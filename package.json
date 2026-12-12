@@ -39,7 +39,7 @@
     "fastify-multer": "^2.0.3",
     "jsonwebtoken": "^9.0.2",
     "mds-log-pump": "^0.0.6",
-    "mongodb": "^5.7.0",
+    "mongodb": "^7.0.0",
     "uuid": "^9.0.1"
   },
   "devDependencies": {
